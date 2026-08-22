@@ -1,0 +1,13 @@
+@echo off
+REM ============================================================
+REM  PLANTILLA — My Pocket RH Assistant (Enterprise 1X)
+REM  Copia este archivo como "iniciar_web_con_llm.bat" y pon TU
+REM  clave de la API DeepSeek en PHR_LLM_API_KEY.
+REM  ⚠️ NUNCA subas iniciar_web_con_llm.bat (con la clave real)
+REM     a GitHub ni lo compartas: está en .gitignore.
+REM ============================================================
+set PHR_LLM_API_KEY=sk-PON_AQUI_TU_CLAVE
+set PHR_LLM_BASE_URL=https://api.deepseek.com/v1
+set PHR_LLM_MODEL=deepseek-chat
+cd /d "%~dp0"
+.venv\Scripts\python.exe agente\arrancar_con_llm.py --port 8787

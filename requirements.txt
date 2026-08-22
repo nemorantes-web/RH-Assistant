@@ -1,0 +1,15 @@
+# Dependencias de la Fase B (RAG) — instalación opcional
+#
+# La Fase A (nestor_rh.py) funciona con la biblioteca estándar de Python.
+# La Fase B (nestor_rh_rag.py) mejora la recuperación con embeddings
+# multilingües (fastembed). Sin fastembed, el agente usa TF-IDF puro
+# (Python estándar) automáticamente.
+#
+# Instalación (entorno virtual del proyecto):
+#     uv venv .venv
+#     uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+#
+# Uso:
+#     .venv/Scripts/python.exe agente/nestor_rh_rag.py "tu consulta"
+
+fastembed>=0.4

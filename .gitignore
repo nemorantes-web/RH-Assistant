@@ -1,0 +1,22 @@
+# ⚠️ SEGURIDAD: este archivo contiene la API key (DeepSeek) — NUNCA subirlo a GitHub.
+iniciar_web_con_llm.bat
+
+# Entorno y temporales
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Copias de seguridad y archivos locales
+*.zip
+backup_tmp/
+*.log
+
+# Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
